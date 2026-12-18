@@ -32,7 +32,7 @@ teacher into a 4-step generator of 1344x768 video with native stereo audio.
 
 ## 🗣️ Updates
 
-* **2026/12/17:** DMAD is accepted to **ICLR 2027** !🎉
+* **2026/12/17:** DMAD is accepted to **ICLR 2027** ! 🎉
 * **2026/10/29:** New 8-step student [`8step_full_critic`](#dmad-checkpoints) 🚀 Freshly trained for 8-step sampling,
   it brings a clear step up in audio-video quality over our 4-step students. Ships with a ComfyUI-layout LoRA: drop it into the
   [8-step workflow](comfyui/README.md#ready-to-run-workflows-24-gb-gpu). Feel free to try it out! 🎛️
